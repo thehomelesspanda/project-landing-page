@@ -5,7 +5,15 @@ body {
     flex-direction: column;
 }
 
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
 ul {
     list-style: none;
     padding: 0;
+    display: flex;
+    gap: 16px;
 }
