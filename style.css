@@ -92,6 +92,11 @@ p {
     align-self: center;
 }
 
+footer {
+    font-size: 9px;
+    text-align: center;
+}
+
 /* Styling of items on site */
 
 nav,
