@@ -33,8 +33,22 @@ header {
     flex-wrap: wrap;
 }
 
+.main > div {
+    width: 300px;
+    flex: 1, 1, 150px;
+}
+
 .main img {
     border-radius: 150px;
+}
+
+header img {
+    border-radius: 0 20px;
+}
+
+h1,
+header p {
+    margin: 8px 0;
 }
 
 /* Styling of items on site */
@@ -42,11 +56,6 @@ header {
 nav,
 header {
     background-color: #000;
-}
-
-h1,
-p {
-    margin: 8px 0;
 }
 
 ul,
