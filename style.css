@@ -21,6 +21,7 @@ nav {
 }
 
 ul {
+    font-size: 18px;
     list-style: none;
     padding: 0;
     display: flex;
@@ -100,8 +101,9 @@ p {
 
 footer {
     margin-top: auto;
-    font-size: 9px;
+    font-size: 12px;
     text-align: center;
+    padding: 24px;
 }
 
 button {
@@ -111,6 +113,18 @@ button {
 }
 
 /* Styling of items on site */
+
+h1 {
+    font-size: 36px;
+}
+
+.welcome {
+    font-size: 16px;
+}
+
+.main {
+    font-size: 18px;
+}
 
 nav,
 header,
@@ -137,12 +151,14 @@ header,
 }
 
 .quote-space {
-    font-size: 24px;
+    font-size: 28px;
+    font-weight: 300px;
     font-style: italic;
     background-color: #9e9e9e;
 }
 
 button {
+    font-size: 14px;
     background-color:#000;
     border-color: #fff;
     color: #fff;
