@@ -47,27 +47,37 @@ header img {
     border-radius: 0 20px;
 }
 
+.quote-space {
+    display: flex;
+    flex-direction: column;
+}
+
+.writer {
+    align-self: flex-end;
+}
+
 h1,
-header p {
+h3,
+p {
     margin: 8px 0;
 }
 
 /* Styling of items on site */
 
 nav,
-header {
+header,
+footer {
     background-color: #000;
 }
 
-ul,
-header,
-.img-header,
-.main {
+body,
+ul {
     color: #fff;
 }
 
 .img-header,
-.main {
+.main,
+.sign-up {
     background-color:#4e4e4e;
     align-content: center;
     text-align: center;
@@ -75,6 +85,13 @@ header,
 
 nav,
 header,
-.main {
+.main,
+.quote-space {
     padding: 24px 96px;
+}
+
+.quote-space {
+    font-size: 24px;
+    font-style: italic;
+    background-color: #9e9e9e;
 }
