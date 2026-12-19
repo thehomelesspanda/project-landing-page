@@ -10,6 +10,7 @@ nav {
     align-items: flex-end;
     justify-content: space-between;
     background-color: #000;
+    padding: 24px 96px;
 }
 
 ul {
@@ -18,4 +19,17 @@ ul {
     padding: 0;
     display: flex;
     gap: 16px;
+}
+
+header {
+    background-color: #000;
+    color: #fff;
+    padding: 24px 96px;
+    display: flex;
+    justify-content: space-between;
+}
+
+h1,
+p {
+    margin: 8px 0;
 }
