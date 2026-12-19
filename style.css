@@ -1,6 +1,7 @@
 /* Spacing and organization of items on site */
 
 body {
+    box-sizing: border-box;
     margin: 0;
     font-family: "Sora", "Roboto", sans-serif;
     display: flex;
@@ -73,14 +74,18 @@ p {
 
 .sign-up {
     margin: 96px;
-    border-radius: 18px;
+    padding: 0 64px;
+    border-radius: 12px;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
+    align-self: center;
+    gap: 16px;
 }
 
 .sign-up-text {
-    margin: 24px;
+    margin: 16px;
     align-self: flex-start;
+    font-size: 12px;
 }
 
 .btn-two {
